@@ -1,0 +1,1347 @@
+@font-face {
+	font-family: 'Atlas Grotesk Web';
+	src: url(AtlasGrotesk-Black-Web.eot);
+	src: url(AtlasGrotesk-Black-Webd41d.eot?#iefix) format('embedded-opentype'), url(AtlasGrotesk-Black-Web.woff) format('woff'), url(AtlasGrotesk-Black-Web.ttf) format('truetype'), url(AtlasGrotesk-Black-Web.svg#AtlasGrotesk-Black) format('svg');
+	font-weight: 900;
+	font-style: normal;
+	font-stretch: normal
+}
+@font-face {
+	font-family: 'Atlas Typewriter Web';
+	src: url(AtlasTypewriter-Regular-Web.eot);
+	src: url(AtlasTypewriter-Regular-Webd41d.eot?#iefix) format('embedded-opentype'), url(AtlasTypewriter-Regular-Web.woff) format('woff'), url(AtlasTypewriter-Regular-Web.ttf) format('truetype'), url(AtlasTypewriter-Regular-Web.svg#AtlasTypewriter-Regular) format('svg');
+	font-weight: 400;
+	font-style: normal;
+	font-stretch: normal
+}
+@import url(http://fonts.googleapis.com/css?family=Source+Sans+Pro);
+
+body {
+  background: #eee;
+}
+.ubicacion{color: #c1383a;
+    font-size: 32px;
+    margin-right: 12px;
+
+}
+.logo{width: 100%;
+height: auto;
+}
+.btn {
+  -webkit-border-radius: 0;
+  -moz-border-radius: 0;
+  border-radius: 0px;
+  font-family: Arial;
+  color: #000000;
+  font-size: 20px;
+  background: #ffffff;
+  padding: 11px 60px 12px 60px;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #292829;
+  background-image: -webkit-linear-gradient(top, #000000, #000000);
+  background-image: -moz-linear-gradient(top, #000000, #000000);
+  background-image: -ms-linear-gradient(top, #000000, #000000);
+  background-image: -o-linear-gradient(top, #000000, #000000);
+  background-image: linear-gradient(to bottom, #000000, #000000);
+  text-decoration: none;
+}
+.twiter_logo{    letter-spacing: 0.65em;}
+.menu {
+  background: white;
+  display: table;
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  text-align: center;
+  font-family: 'Source Sans Pro', sans-serif;
+}
+.menu ul {
+  display: table-row;
+}
+.menu li {
+  display: table-cell;
+  height: 100%;
+  -webkit-transform: skew(-20deg);
+          transform: skew(-20deg);
+  -webkit-transition: -webkit-transform 0.2s ease;
+  transition: -webkit-transform 0.2s ease;
+  transition: transform 0.2s ease;
+  transition: transform 0.2s ease, -webkit-transform 0.2s ease;
+}
+.menu li:hover {
+  -webkit-transform: skew(-20deg) translateY(-15%);
+          transform: skew(-20deg) translateY(-15%);
+}
+.menu li a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+  padding: 125px 0 10px 0;
+  vertical-align: bottom;
+  -webkit-transform: skew(25deg) translateX(-25px);
+          transform: skew(25deg) translateX(-25px);
+}
+.menu .btn-orange {
+  background: #FF851B;
+  color: #FFFFFF;
+}
+.menu .btn-red {
+  background: #FF4136;
+  color: #FFFFFF;
+}
+.menu .btn-green {
+  background: #2ECC40;
+  color: #FFFFFF;
+}
+.menu .btn-white {
+  background: #FFFFFF;
+  color: #111111;
+}
+.menu .btn-blue {
+  background: #0074D9;
+  color: #FFFFFF;
+}
+.menu .btn-black {
+  background: #111111;
+  color: #FFFFFF;
+}
+.menu .btn-fuchsia {
+  background: #F012BE;
+  color: #FFFFFF;
+}
+body, div, h1, h2, html, p {
+	margin: 0;
+	padding: 0;
+	font-size: 14px;
+	font-family: Helvetica, arial, sans-serif
+}
+.no-js {
+	z-index: 20;
+	position: absolute;
+	color: #fff;
+	left: 100px;
+	top: 150px;
+	right: 100px
+}
+#info {
+	height: 6em;
+	line-height: 1.5em
+}
+#info p {
+	
+	font-size:41px
+}
+#info p:first-of-type {
+	
+	line-height: 1.1em
+}
+body {
+	background: #000;
+	overflow: hidden
+}
+.iframeblocker {
+	z-index: 50
+}
+/*iframe {
+	pointer-events: none
+}*/
+#prog-container, #progress {
+	position: absolute;
+	top: 85px;
+	left: 24px;
+	bottom: 83px;
+	right: auto;
+	
+	z-index: 500;
+	background: #f5f5f5;
+	transition: opacity 600ms ease
+}
+body.woop #prog-container, body.woop #progress {
+	opacity: 0
+}
+#progress {
+	position: absolute;
+	top: 0;
+	left: 0;
+	bottom: 0;
+	z-index: 501;
+	background: #aaa
+}
+a {
+	color: #a0a5a8;
+	text-decoration: none
+}
+input {
+	background: 0 0;
+	border: none;
+	border-bottom: 2px solid #fff;
+	width: 100%;
+	margin: 0 0 2em;
+	font-size: 14px;
+	padding-left: 1em;
+	padding-bottom: .5em;
+	color: #f5f5f5;
+	border-radius: 0
+}
+textarea {
+	background: 0 0;
+	border: 2px solid #fff;
+	width: 100%;
+	padding: .5em;
+	color: #f5f5f5;
+	font-size: 14px;
+	font-family: "Atlas Typewriter Web";
+	text-transform: uppercase
+}
+input {
+	font-family: "Atlas Typewriter Web"
+}
+input[type=submit] {
+	display: none;
+	font-family: "Atlas Grotesk Web"
+}
+label {
+	float: right;
+	margin-top: 1em;
+	color: #fff;
+	cursor: pointer
+}
+label svg {
+	color: #fff;
+	fill: currentColor;
+	vertical-align: top
+}
+::-webkit-input-placeholder {
+color:#f5f5f5;
+font-family:"Atlas Typewriter Web";
+text-transform:uppercase
+}
+:-moz-placeholder {
+color:#f5f5f5;
+font-family:"Atlas Typewriter Web";
+text-transform:uppercase
+}
+::-moz-placeholder {
+color:#f5f5f5;
+font-family:"Atlas Typewriter Web";
+text-transform:uppercase
+}
+:-ms-input-placeholder {
+color:#f5f5f5;
+font-family:"Atlas Typewriter Web";
+text-transform:uppercase
+}
+.closebutton {
+	color: #fff;
+	fill: currentColor;
+	font-size: 60px;
+	position: absolute;
+	bottom: -20px;
+	left: -20px
+}
+.closebutton:hover {
+	color: #fd542f
+}
+ #box3 {
+	position: absolute;
+	z-index: 30;
+	bottom: 67px;
+	left: 43px;
+	width: 60px;
+	height: 56px;
+	
+}
+#box2 {
+	position: absolute;
+	z-index: 30;
+	bottom: 105px;
+	left: 43px;
+	width: 60px;
+	height: 56px;
+}
+#box3 {
+	/*left: 145px;
+	width: 100%;
+	-webkit-border-image: -webkit-linear-gradient(left, rgba(255,255,255,.8) 1%, rgba(170,170,170,0) 65%) 0 0 100% 0/0 0 2px 0 stretch;
+	-moz-border-image: -moz-linear-gradient(left, rgba(255,255,255,.8) 1%, rgba(170,170,170,0) 65%) 0 0 100% 0/0 0 2px 0 stretch;
+	border-image-slice: 0 0 100% 0;
+	border-image-width: 0 0 2px 0;
+	border-image-source: -ms-linear-gradient(left, rgba(255,255,255,.8) 1%, rgba(170,170,170,0) 65%);
+	border-image-repeat: stretch*/
+}
+#box1, #box2, #box3, #btns, #info, #info-btn, #next-btn, #pause-btn, #play-btn, #social, h1 {
+	visibility: visible;
+	opacity: 1;
+	transition-duration: 600ms;
+	transition-property: visibility, opacity;
+	transition-timing-function: cubic-bezier(0.77, 0, .175, 1)
+}
+h1 {
+	color: #fff;
+	fill: currentColor
+}
+h2 {
+	font-family: "Atlas Grotesk Web";
+	font-size: 60px;
+	line-height: 40px;
+	margin-bottom: 32px;
+	position: absolute;
+	right: 0;
+	top: -40px;
+	color: #a0a5a8;
+	transform-origin: 100% 100%;
+	transform: rotate(-90deg);
+	-webkit-transform-origin: 100% 100%;
+	-webkit-transform: rotate(-90deg);
+	text-align: right;
+	box-sizing: border-box;
+	z-index: 30
+}
+body.woop #box1, body.woop #box2, body.woop #box3, body.woop #info-btn, body.woop #next-btn, body.woop #pause-btn, body.woop #play-btn, body.woop #social {
+	opacity: 0;
+	visibility: hidden;
+	overflow: hidden
+}
+body.woop h1 {
+	opacity: .6
+}
+body.woop #btns {
+	opacity: 0;
+	visibility: hidden;
+	overflow: hidden
+}
+#vid1 {
+	position: absolute;
+	top: 0;
+	right: 0
+}
+#about, #contact {
+	visibility: hidden;
+	transform: scale(2);
+	transform-origin: 100% 0;
+	opacity: 0;
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	line-height: 24px;
+	color: #a0a5a8;
+	-webkit-transition: all 600ms ease;
+	-moz-transition: all 600ms ease;
+	-ms-transition: all 600ms ease;
+	-o-transition: all 600ms ease;
+	transition: all 600ms ease;
+	z-index: 20
+}
+#about {
+	transform-origin: 0 100%
+}
+#about.mesh, #about.standalone, #contact.mesh, #contact.standalone {
+	visibility: visible;
+	transform: scale(1);
+	opacity: 1
+}
+/*.overlay-bg {
+	position: absolute;
+	top: 0;
+	left: 40px;
+	bottom: 40px;
+	right: 0;
+	background: url(data:image/gif;base64,R0lGODlhBAAEAIABAGVrcP///yH5BAEAAAEALAAAAAAEAAQAAAIFBBKGy1EAOw==)
+}
+.overlay-table {
+	display: table;
+	width: 35%;
+	min-width: 300px;
+	height: 100%;
+	margin: 0 auto
+}
+.overlay-table-inner {
+	display: table-cell;
+	vertical-align: middle;
+	width: 100px
+}
+#about p, #contact p {
+	color: #f5f5f5;
+	font-family: "Atlas Typewriter Web";
+	font-size: 14px
+}*/
+#info {
+	position: absolute;
+	bottom: 66px;
+	right: 24px;
+	z-index: 100;
+	color: #f5f5f5;
+	text-align: right;
+	    width: auto;
+	color: rgba(255,255,255,.8);
+	text-shadow: 1px 0 0 #000, -1px 0 0 #000, 0 1px 0 #000, 0 -1px 0 #000, 1px 1px #000, -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000;
+}
+#info a {
+	color: #f5f5f5
+}
+#info a:hover {
+	text-decoration: underline
+}
+#info p:first-of-type {
+	color: #ffffff
+}
+h1 {
+	position: absolute;
+	z-index: 100;
+	top: 20px;
+	left: 22px
+}
+#info-btn, #next-btn, #pause-btn, #play-btn {
+	z-index: 100;
+	position: absolute;
+	color: #fff;
+	fill: currentColor
+}
+#about-btn:hover, #contact-btn:hover, #info-btn:hover, #next-btn:hover, #pause-btn:hover, #play-btn:hover, .social a:hover {
+	color: #fd542f;
+	fill: currentColor;
+	cursor: pointer
+}
+#social {
+	    position: absolute;
+    bottom: 124px;
+    left: 43px;
+    z-index: 100;
+}
+
+
+.social a {
+	margin: 0 12px;
+	color: #a0a5a8;
+	fill: currentColor
+}
+#about .social a {
+	color: #f5f5f5
+}
+#about .social a:hover {
+	color: #fd542f
+}
+#social a:last-of-type {
+	margin: 0
+}
+#btns {
+	position: absolute;
+	right: 30px;
+	top: 0;
+	color: rgba(255,255,255,.8);
+	-webkit-transform-origin: 100% 100%;
+	-webkit-transform: rotate(-90deg);
+	transform-origin: 100% 100%;
+	transform: rotate(-90deg);
+	text-align: right;
+	padding-right: 20px;
+	box-sizing: border-box;
+	z-index: 30;
+	font-size: 14px;
+	font-family: 'Atlas Grotesk Web', Helvetica, Arial, sans-serif
+}
+#btns a {
+	color: rgba(255,255,255,.8)
+}
+#next-btn {
+	left: 92px;
+    bottom: 18px;
+}
+	
+
+#info-btn {
+	
+	left: 42px;
+	bottom: 18px
+}
+#play-btn {
+	bottom: 18px;
+	left: 102px
+}
+#video-player {
+	z-index: 10;
+	position: absolute;
+	left: 0;
+	right: 0;
+	top: 0;
+	bottom: 0;
+	-webkit-transform: translateZ(0);
+	-webkit-transition: all 600ms ease;
+	transition: all 600ms ease;
+	transform: scale(1.15)
+}
+body.woop #video-player {
+	transform: scale(1.2)
+}
+#holder {
+	z-index: 30;
+	position: absolute;
+	left: 0;
+	top: 0;
+	right: 0;
+	bottom: 0;
+/*background: url(data:image/gif;base64,R0lGODlhBAAEAIABAGVrcP///yH5BAEAAAEALAAAAAAEAAQAAAIFBBKGy1EAOw==);*/
+	border-width: 12px;
+	border-style: solid;
+	border-color: #000;
+	pointer-events: none;
+	opacity: .5;
+	transition: all 600ms ease
+}
+body.woop #holder {
+	top: -12px;
+	left: -12px;
+	right: -12px;
+	bottom: -12px;
+	opacity: 0
+}
+.vjs-current-time, .vjs-duration, .vjs-fullscreen-control, .vjs-live-controls, .vjs-mute-control, .vjs-play-control, .vjs-remaining-time, .vjs-seek-handle, .vjs-time-divider, .vjs-volume-control {
+	display: none
+}
+.vjs-progress-control {
+	display: block!important;
+	transform-origin: 0 0;
+	transform: rotate(90deg);
+	height: 2px!important;
+	top: 0!important
+}
+.vjs-control-bar {
+	bottom: auto!important;
+	visibility: visible!important;
+	opacity: 1!important;
+transition:visibility:600ms, opacity 600ms!important
+}
+.vjs-default-skin .vjs-control-bar {
+	background-color: transparent!important
+}
+.vjs-play-progress {
+	background: #fff!important
+}
+.vjs-user-inactive .vjs-control-bar {
+	display: none!important
+}
+.vjs-user-active .vjs-control-bar {
+	display: block!important
+}
+.vjs-default-skin .vjs-slider {
+	background-color: rgba(255,255,255,.5)!important
+}
+@media (max-width:1024px) {
+html.touch #btns, html.touch #info, html.touch #next-btn, html.touch #pause-btn, html.touch #prog-container, html.touch #progress, html.touch h1 {
+	visibility: visible;
+	opacity: 1
+}
+html.touch body.mobwoop #btns, html.touch body.mobwoop #info, html.touch body.mobwoop #next-btn, html.touch body.mobwoop #pause-btn, html.touch body.mobwoop #prog-container, html.touch body.mobwoop #progress, html.touch body.mobwoop h1 {
+	visibility: hidden;
+	opacity: 0
+}
+html.touch iframe {
+	pointer-events: auto
+}
+html.touch #holder {
+	display: none
+}
+h2 {
+	font-size: 24px;
+	right: -13px
+}
+.overlay-bg {
+	left: 24px;
+	bottom: 24px
+}
+#btns {
+	right: 8px;
+	top: -8px
+}
+#box1, #box2, #box3, #info-btn, #play-btn {
+	display:inline;
+}
+#info {    z-index: 50;
+	    text-transform: capitalize;
+	bottom: -8px;
+	right: 8px;
+	left: 8px;
+	font-size: 12px;
+	width: auto;
+	height: 8em
+}
+#info p{
+	bottom: 12px;
+	right: 8px;
+	left: 8px;
+	font-size: 1.8em;
+	width: auto;
+	height: 8em
+}
+.ubicacion{color:#df040b;
+font-size:18px
+}
+#social {
+	display: none
+}
+#next-btn {
+	;
+	right: 8px;
+	
+}
+form {
+	width: 280px
+}
+}
+/*!
+Video.js Default Styles (http://videojs.com)
+Version 4.12.9
+Create your own skin at http://designer.videojs.com
+*/
+.vjs-default-skin {
+	color: #ccc
+}
+@font-face {
+	font-family: VideoJS;
+	src: url(f/3/vjs.html);
+	src: url(f/3/vjsd41d.html?#iefix) format('embedded-opentype'), url(f/3/vjs-2.html) format('woff'), url(f/3/vjs-3.html) format('truetype'), url(f/3/vjs-4.html#icomoon) format('svg');
+	font-weight: 400;
+	font-style: normal
+}
+.vjs-default-skin .vjs-slider {
+	outline: 0;
+	position: relative;
+	cursor: pointer;
+	padding: 0
+}
+.vjs-default-skin .vjs-slider:focus {
+	-webkit-box-shadow: 0 0 2em #fff;
+	-moz-box-shadow: 0 0 2em #fff;
+	box-shadow: 0 0 2em #fff
+}
+.vjs-default-skin .vjs-slider-handle {
+	position: absolute;
+	left: 0;
+	top: 0
+}
+.vjs-default-skin .vjs-slider-handle:before {
+	content: "\e009";
+	font-family: VideoJS;
+	font-size: 1em;
+	line-height: 1;
+	text-align: center;
+	text-shadow: 0 0 1em #fff;
+	position: absolute;
+	top: 0;
+	left: 0;
+	-webkit-transform: rotate(-45deg);
+	-moz-transform: rotate(-45deg);
+	-ms-transform: rotate(-45deg);
+	-o-transform: rotate(-45deg);
+	transform: rotate(-45deg)
+}
+.vjs-default-skin .vjs-control-bar {
+	display: none;
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	height: 3em
+}
+.vjs-default-skin.vjs-has-started .vjs-control-bar {
+	display: block;
+	visibility: visible;
+	opacity: 1;
+	-webkit-transition: visibility .1s, opacity .1s;
+	-moz-transition: visibility .1s, opacity .1s;
+	-o-transition: visibility .1s, opacity .1s;
+	transition: visibility .1s, opacity .1s
+}
+.vjs-default-skin.vjs-has-started.vjs-user-inactive.vjs-playing .vjs-control-bar {
+	display: block;
+	visibility: hidden;
+	opacity: 0;
+	-webkit-transition: visibility 1s, opacity 1s;
+	-moz-transition: visibility 1s, opacity 1s;
+	-o-transition: visibility 1s, opacity 1s;
+	transition: visibility 1s, opacity 1s
+}
+.vjs-default-skin.vjs-controls-disabled .vjs-control-bar, .vjs-default-skin.vjs-error .vjs-control-bar, .vjs-default-skin.vjs-using-native-controls .vjs-control-bar {
+	display: none
+}
+.vjs-audio.vjs-default-skin.vjs-has-started.vjs-user-inactive.vjs-playing .vjs-control-bar {
+	opacity: 1;
+	visibility: visible
+}
+@media \0screen {
+.vjs-default-skin.vjs-user-inactive.vjs-playing .vjs-control-bar :before {
+	content: ""
+}
+}
+.vjs-default-skin .vjs-control {
+	outline: 0;
+	position: relative;
+	float: left;
+	text-align: center;
+	margin: 0;
+	padding: 0;
+	height: 3em;
+	width: 4em
+}
+.vjs-default-skin .vjs-control:before {
+	font-family: VideoJS;
+	font-size: 1.5em;
+	line-height: 2;
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	text-align: center;
+	text-shadow: 1px 1px 1px rgba(0,0,0,.5)
+}
+.vjs-default-skin .vjs-control:focus:before, .vjs-default-skin .vjs-control:hover:before {
+	text-shadow: 0 0 1em #fff
+}
+.vjs-default-skin .vjs-control-text {
+	border: 0;
+	clip: rect(0 0 0 0);
+	height: 1px;
+	margin: -1px;
+	overflow: hidden;
+	padding: 0;
+	position: absolute;
+	width: 1px
+}
+.vjs-default-skin .vjs-play-control {
+	width: 5em;
+	cursor: pointer
+}
+.vjs-default-skin .vjs-play-control:before {
+	content: "\e001"
+}
+.vjs-default-skin.vjs-playing .vjs-play-control:before {
+	content: "\e002"
+}
+.vjs-default-skin .vjs-playback-rate .vjs-playback-rate-value {
+	font-size: 1.5em;
+	line-height: 2;
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	text-align: center;
+	text-shadow: 1px 1px 1px rgba(0,0,0,.5)
+}
+.vjs-default-skin .vjs-playback-rate.vjs-menu-button .vjs-menu .vjs-menu-content {
+	width: 4em;
+	left: -2em;
+	list-style: none
+}
+.vjs-default-skin .vjs-mute-control, .vjs-default-skin .vjs-volume-menu-button {
+	cursor: pointer;
+	float: right
+}
+.vjs-default-skin .vjs-mute-control:before, .vjs-default-skin .vjs-volume-menu-button:before {
+	content: "\e006"
+}
+.vjs-default-skin .vjs-mute-control.vjs-vol-0:before, .vjs-default-skin .vjs-volume-menu-button.vjs-vol-0:before {
+	content: "\e003"
+}
+.vjs-default-skin .vjs-mute-control.vjs-vol-1:before, .vjs-default-skin .vjs-volume-menu-button.vjs-vol-1:before {
+	content: "\e004"
+}
+.vjs-default-skin .vjs-mute-control.vjs-vol-2:before, .vjs-default-skin .vjs-volume-menu-button.vjs-vol-2:before {
+	content: "\e005"
+}
+.vjs-default-skin .vjs-volume-control {
+	width: 5em;
+	float: right
+}
+.vjs-default-skin .vjs-volume-bar {
+	width: 5em;
+	height: .6em;
+	margin: 1.1em auto 0
+}
+.vjs-default-skin .vjs-volume-level {
+	position: absolute;
+	top: 0;
+	left: 0;
+	height: .5em;
+	width: 100%;
+	background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAYAAAAGCAYAAADgzO9IAAAAP0lEQVQIHWWMAQoAIAgDR/QJ/Ub//04+w7ZICBwcOg5FZi5iBB82AGzixEglJrd4TVK5XUJpskSTEvpdFzX9AB2pGziSQcvAAAAAAElFTkSuQmCC) -50% 0 #66a8cc
+}
+.vjs-default-skin .vjs-volume-bar .vjs-volume-handle {
+	width: .5em;
+	height: .5em;
+	left: 4.5em
+}
+.vjs-default-skin .vjs-volume-handle:before {
+	font-size: .9em;
+	top: -.2em;
+	left: -.2em;
+	width: 1em;
+	height: 1em
+}
+.vjs-default-skin .vjs-volume-menu-button .vjs-menu {
+	display: block;
+	width: 0;
+	height: 0;
+	border-top-color: transparent
+}
+.vjs-default-skin .vjs-volume-menu-button .vjs-menu .vjs-menu-content {
+	height: 0;
+	width: 0
+}
+.vjs-default-skin .vjs-volume-menu-button .vjs-menu.vjs-lock-showing, .vjs-default-skin .vjs-volume-menu-button:hover .vjs-menu {
+	border-top-color: rgba(7,40,50,.5)
+}
+.vjs-default-skin .vjs-volume-menu-button .vjs-menu.vjs-lock-showing .vjs-menu-content, .vjs-default-skin .vjs-volume-menu-button:hover .vjs-menu .vjs-menu-content {
+	height: 2.9em;
+	width: 10em
+}
+.vjs-default-skin .vjs-progress-control {
+	position: absolute;
+	left: 0;
+	right: 0;
+	width: auto;
+	font-size: .3em;
+	height: 1em;
+	top: -1em;
+	-webkit-transition: all .4s;
+	-moz-transition: all .4s;
+	-o-transition: all .4s;
+	transition: all .4s
+}
+.vjs-default-skin:hover .vjs-progress-control {
+	font-size: .9em;
+	-webkit-transition: all .2s;
+	-moz-transition: all .2s;
+	-o-transition: all .2s;
+	transition: all .2s
+}
+.vjs-default-skin .vjs-progress-holder {
+	height: 100%
+}
+.vjs-default-skin .vjs-progress-holder .vjs-load-progress, .vjs-default-skin .vjs-progress-holder .vjs-load-progress div, .vjs-default-skin .vjs-progress-holder .vjs-play-progress {
+	position: absolute;
+	display: block;
+	height: 100%;
+	margin: 0;
+	padding: 0;
+	width: 0;
+	left: 0;
+	top: 0
+}
+.vjs-default-skin .vjs-play-progress {
+	background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAYAAAAGCAYAAADgzO9IAAAAP0lEQVQIHWWMAQoAIAgDR/QJ/Ub//04+w7ZICBwcOg5FZi5iBB82AGzixEglJrd4TVK5XUJpskSTEvpdFzX9AB2pGziSQcvAAAAAAElFTkSuQmCC) -50% 0 #66a8cc
+}
+.vjs-default-skin .vjs-load-progress {
+	background: #646464;
+	background: rgba(255,255,255,.2)
+}
+.vjs-default-skin .vjs-load-progress div {
+	background: #787878;
+	background: rgba(255,255,255,.1)
+}
+.vjs-default-skin .vjs-seek-handle {
+	width: 1.5em;
+	height: 100%
+}
+.vjs-default-skin .vjs-seek-handle:before {
+	padding-top: .1em
+}
+.vjs-default-skin.vjs-live .vjs-progress-control, .vjs-default-skin.vjs-live .vjs-time-controls, .vjs-default-skin.vjs-live .vjs-time-divider {
+	display: none
+}
+.vjs-default-skin.vjs-live .vjs-live-display {
+	display: block
+}
+.vjs-default-skin .vjs-live-display {
+	display: none;
+	font-size: 1em;
+	line-height: 3em
+}
+.vjs-default-skin .vjs-time-controls {
+	font-size: 1em;
+	line-height: 3em
+}
+.vjs-default-skin .vjs-current-time, .vjs-default-skin .vjs-duration {
+	float: left
+}
+.vjs-default-skin .vjs-remaining-time {
+	display: none;
+	float: left
+}
+.vjs-time-divider {
+	float: left;
+	line-height: 3em
+}
+.vjs-default-skin .vjs-fullscreen-control {
+	width: 3.8em;
+	cursor: pointer;
+	float: right
+}
+.vjs-default-skin .vjs-fullscreen-control:before {
+	content: "\e000"
+}
+.vjs-default-skin.vjs-fullscreen .vjs-fullscreen-control:before {
+	content: "\e00b"
+}
+.vjs-default-skin .vjs-big-play-button {
+	left: .5em;
+	top: .5em;
+	font-size: 3em;
+	display: block;
+	z-index: 2;
+	position: absolute;
+	width: 4em;
+	height: 2.6em;
+	text-align: center;
+	vertical-align: middle;
+	cursor: pointer;
+	opacity: 1;
+	background-color: #07141e;
+	background-color: rgba(7,20,30,.7);
+	border: .1em solid #3b4249;
+	-webkit-border-radius: .8em;
+	-moz-border-radius: .8em;
+	border-radius: .8em;
+	-webkit-box-shadow: 0 0 1em rgba(255,255,255,.25);
+	-moz-box-shadow: 0 0 1em rgba(255,255,255,.25);
+	box-shadow: 0 0 1em rgba(255,255,255,.25);
+	-webkit-transition: all .4s;
+	-moz-transition: all .4s;
+	-o-transition: all .4s;
+	transition: all .4s
+}
+.vjs-default-skin.vjs-big-play-centered .vjs-big-play-button {
+	left: 50%;
+	margin-left: -2.1em;
+	top: 50%;
+	margin-top: -1.4000000000000001em
+}
+.vjs-default-skin.vjs-controls-disabled .vjs-big-play-button, .vjs-default-skin.vjs-has-started .vjs-big-play-button, .vjs-default-skin.vjs-using-native-controls .vjs-big-play-button {
+	display: none
+}
+.vjs-default-skin .vjs-big-play-button:focus, .vjs-default-skin:hover .vjs-big-play-button {
+	outline: 0;
+	border-color: #fff;
+	background-color: #505050;
+	background-color: rgba(50,50,50,.75);
+	-webkit-box-shadow: 0 0 3em #fff;
+	-moz-box-shadow: 0 0 3em #fff;
+	box-shadow: 0 0 3em #fff;
+	-webkit-transition: all 0s;
+	-moz-transition: all 0s;
+	-o-transition: all 0s;
+	transition: all 0s
+}
+.vjs-default-skin .vjs-big-play-button:before {
+	content: "\e001";
+	font-family: VideoJS;
+	line-height: 2.6em;
+	text-shadow: .05em .05em .1em #000;
+	text-align: center;
+	position: absolute;
+	left: 0;
+	width: 100%;
+	height: 100%
+}
+.vjs-error .vjs-big-play-button, .vjs-error-display {
+	display: none
+}
+.vjs-error .vjs-error-display {
+	display: block;
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%
+}
+.vjs-error .vjs-error-display:before {
+	content: 'X';
+	font-family: Arial;
+	font-size: 4em;
+	color: #666;
+	line-height: 1;
+	text-shadow: .05em .05em .1em #000;
+	text-align: center;
+	vertical-align: middle;
+	position: absolute;
+	left: 0;
+	top: 50%;
+	margin-top: -.5em;
+	width: 100%
+}
+.vjs-error-display div {
+	position: absolute;
+	bottom: 1em;
+	right: 0;
+	left: 0;
+	font-size: 1.4em;
+	text-align: center;
+	padding: 3px;
+	background: #000;
+	background: rgba(0,0,0,.5)
+}
+.vjs-error-display a, .vjs-error-display a:visited {
+	color: #F4A460
+}
+.vjs-loading-spinner {
+	display: none;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	font-size: 4em;
+	line-height: 1;
+	width: 1em;
+	height: 1em;
+	margin-left: -.5em;
+	margin-top: -.5em;
+	opacity: .75
+}
+.vjs-seeking .vjs-loading-spinner, .vjs-waiting .vjs-loading-spinner {
+	display: block;
+	-webkit-animation: spin 1.5s infinite linear;
+	-moz-animation: spin 1.5s infinite linear;
+	-o-animation: spin 1.5s infinite linear;
+	animation: spin 1.5s infinite linear
+}
+.vjs-error .vjs-loading-spinner {
+	display: none;
+	-webkit-animation: none;
+	-moz-animation: none;
+	-o-animation: none;
+	animation: none
+}
+.vjs-default-skin .vjs-loading-spinner:before {
+	content: "\e01e";
+	font-family: VideoJS;
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 1em;
+	height: 1em;
+	text-align: center;
+	text-shadow: 0 0 .1em #000
+}
+@-moz-keyframes spin {
+0% {
+-moz-transform:rotate(0deg)
+}
+100% {
+-moz-transform:rotate(359deg)
+}
+}
+@-webkit-keyframes spin {
+0% {
+-webkit-transform:rotate(0deg)
+}
+100% {
+-webkit-transform:rotate(359deg)
+}
+}
+@-o-keyframes spin {
+0% {
+-o-transform:rotate(0deg)
+}
+100% {
+-o-transform:rotate(359deg)
+}
+}
+@keyframes spin {
+0% {
+transform:rotate(0deg)
+}
+100% {
+transform:rotate(359deg)
+}
+}
+.vjs-default-skin .vjs-menu-button {
+	float: right;
+	cursor: pointer
+}
+.vjs-default-skin .vjs-menu {
+	display: none;
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	width: 0;
+	height: 0;
+	margin-bottom: 3em;
+	border-left: 2em solid transparent;
+	border-right: 2em solid transparent;
+	border-top: 1.55em solid #000;
+	border-top-color: rgba(7,40,50,.5)
+}
+.vjs-default-skin .vjs-menu-button .vjs-menu .vjs-menu-content {
+	display: block;
+	padding: 0;
+	margin: 0;
+	position: absolute;
+	width: 10em;
+	bottom: 1.5em;
+	max-height: 15em;
+	overflow: auto;
+	left: -5em;
+	background-color: #07141e;
+	background-color: rgba(7,20,30,.7);
+	-webkit-box-shadow: -.2em -.2em .3em rgba(255,255,255,.2);
+	-moz-box-shadow: -.2em -.2em .3em rgba(255,255,255,.2);
+	box-shadow: -.2em -.2em .3em rgba(255,255,255,.2)
+}
+.vjs-default-skin .vjs-control-content .vjs-menu.vjs-lock-showing, .vjs-default-skin .vjs-menu-button:hover .vjs-control-content .vjs-menu {
+	display: block
+}
+.vjs-default-skin.vjs-scrubbing .vjs-menu-button:hover .vjs-control-content .vjs-menu {
+	display: none
+}
+.vjs-default-skin .vjs-menu-button ul li {
+	list-style: none;
+	margin: 0;
+	padding: .3em 0;
+	line-height: 1.4em;
+	font-size: 1.2em;
+	text-align: center;
+	text-transform: lowercase
+}
+.vjs-default-skin .vjs-menu-button ul li.vjs-selected {
+	background-color: #000
+}
+.vjs-default-skin .vjs-menu-button ul li.vjs-selected:focus, .vjs-default-skin .vjs-menu-button ul li.vjs-selected:hover, .vjs-default-skin .vjs-menu-button ul li:focus, .vjs-default-skin .vjs-menu-button ul li:hover {
+	outline: 0;
+	color: #111;
+	background-color: #fff;
+	background-color: rgba(255,255,255,.75);
+	-webkit-box-shadow: 0 0 1em #fff;
+	-moz-box-shadow: 0 0 1em #fff;
+	box-shadow: 0 0 1em #fff
+}
+.vjs-default-skin .vjs-menu-button ul li.vjs-menu-title {
+	text-align: center;
+	text-transform: uppercase;
+	font-size: 1em;
+	line-height: 2em;
+	padding: 0;
+	margin: 0 0 .3em;
+	font-weight: 700;
+	cursor: default
+}
+.vjs-default-skin .vjs-subtitles-button:before {
+	content: "\e00c"
+}
+.vjs-default-skin .vjs-captions-button:before {
+	content: "\e008"
+}
+.vjs-default-skin .vjs-chapters-button:before {
+	content: "\e00c"
+}
+.vjs-default-skin .vjs-chapters-button.vjs-menu-button .vjs-menu .vjs-menu-content {
+	width: 24em;
+	left: -12em
+}
+.vjs-default-skin .vjs-captions-button:focus .vjs-control-content:before, .vjs-default-skin .vjs-captions-button:hover .vjs-control-content:before {
+	-webkit-box-shadow: 0 0 1em #fff;
+	-moz-box-shadow: 0 0 1em #fff;
+	box-shadow: 0 0 1em #fff
+}
+.video-js {
+	background-color: #000;
+	position: relative;
+	padding: 0;
+	font-size: 10px;
+	vertical-align: middle;
+	font-weight: 400;
+	font-style: normal;
+	font-family: Arial, sans-serif;
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none
+}
+.video-js .vjs-tech {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%
+}
+.video-js:-moz-full-screen {
+position:absolute
+}
+body.vjs-full-window {
+	padding: 0;
+	margin: 0;
+	height: 100%;
+	overflow-y: auto
+}
+.video-js.vjs-fullscreen {
+	position: fixed;
+	overflow: hidden;
+	z-index: 1000;
+	left: 0;
+	top: 0;
+	bottom: 0;
+	right: 0;
+	width: 100%!important;
+	height: 100%!important
+}
+.video-js:-webkit-full-screen {
+width:100%!important;
+height:100%!important
+}
+.video-js.vjs-fullscreen.vjs-user-inactive {
+	cursor: none
+}
+.vjs-poster {
+	background-repeat: no-repeat;
+	background-position: 50% 50%;
+	background-size: contain;
+	background-color: #000;
+	cursor: pointer;
+	margin: 0;
+	padding: 0;
+	position: absolute;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	left: 0
+}
+.vjs-poster img {
+	display: block;
+	margin: 0 auto;
+	max-height: 100%;
+	padding: 0;
+	width: 100%
+}
+.video-js.vjs-has-started .vjs-poster {
+	display: none
+}
+.video-js.vjs-audio.vjs-has-started .vjs-poster {
+	display: block
+}
+.video-js.vjs-controls-disabled .vjs-poster, .video-js.vjs-using-native-controls .vjs-poster {
+	display: none
+}
+.video-js .vjs-text-track-display {
+	position: absolute;
+	top: 0;
+	left: 0;
+	bottom: 3em;
+	right: 0;
+	pointer-events: none
+}
+.vjs-caption-settings {
+	position: relative;
+	top: 1em;
+	background-color: #000;
+	opacity: .75;
+	color: #FFF;
+	margin: 0 auto;
+	padding: .5em;
+	height: 15em;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	width: 40em
+}
+.vjs-caption-settings .vjs-tracksettings {
+	top: 0;
+	bottom: 2em;
+	left: 0;
+	right: 0;
+	position: absolute;
+	overflow: auto
+}
+.vjs-caption-settings .vjs-tracksettings-colors, .vjs-caption-settings .vjs-tracksettings-font {
+	float: left
+}
+.vjs-caption-settings .vjs-tracksettings-colors:after, .vjs-caption-settings .vjs-tracksettings-controls:after, .vjs-caption-settings .vjs-tracksettings-font:after {
+	clear: both
+}
+.vjs-caption-settings .vjs-tracksettings-controls {
+	position: absolute;
+	bottom: 1em;
+	right: 1em
+}
+.vjs-caption-settings .vjs-tracksetting {
+	margin: 5px;
+	padding: 3px;
+	min-height: 40px
+}
+.vjs-caption-settings .vjs-tracksetting label {
+	display: block;
+	width: 100px;
+	margin-bottom: 5px
+}
+.vjs-caption-settings .vjs-tracksetting span {
+	display: inline;
+	margin-left: 5px
+}
+.vjs-caption-settings .vjs-tracksetting>div {
+	margin-bottom: 5px;
+	min-height: 20px
+}
+.vjs-caption-settings .vjs-tracksetting>div:last-child {
+	margin-bottom: 0;
+	padding-bottom: 0;
+	min-height: 0
+}
+.vjs-caption-settings label>input {
+	margin-right: 10px
+}
+.vjs-caption-settings input[type=button] {
+	width: 40px;
+	height: 40px
+}
+.vjs-hidden {
+	display: none!important
+}
+.vjs-lock-showing {
+	display: block!important;
+	opacity: 1;
+	visibility: visible
+}
+.vjs-no-js {
+	padding: 2em;
+	color: #ccc;
+	background-color: #333;
+	font-size: 1.8em;
+	font-family: Arial, sans-serif;
+	text-align: center;
+	width: 30em;
+	height: 15em;
+	margin: 0 auto
+}
+.vjs-no-js a, .vjs-no-js a:visited {
+	color: #F4A460
+}
+@font-face {
+	font-family: 'Atlas Grotesk Web';
+	src: url(AtlasGrotesk-Black-Web.eot);
+	src: url(AtlasGrotesk-Black-Web.eot?#iefix) format('embedded-opentype'), url(AtlasGrotesk-Black-Web.woff) format('woff'), url(AtlasGrotesk-Black-Web.ttf) format('truetype'), url(AtlasGrotesk-Black-Web.svg#AtlasGrotesk-Black) format('svg');
+	font-weight: 900;
+	font-style: normal;
+	font-stretch: normal
+}
+.AtlasGrotesk-Black-Web {
+	font-family: 'Atlas Grotesk Web';
+	font-weight: 900;
+	font-style: normal;
+	font-stretch: normal
+}
+@font-face {
+	font-family: 'Atlas Typewriter Web';
+	src: url(AtlasTypewriter-Regular-Web.eot);
+	src: url(AtlasTypewriter-Regular-Web.eot?#iefix) format('embedded-opentype'), url(AtlasTypewriter-Regular-Web.woff) format('woff'), url(AtlasTypewriter-Regular-Web.ttf) format('truetype'), url(AtlasTypewriter-Regular-Web.svg#AtlasTypewriter-Regular) format('svg');
+	font-weight: 400;
+	font-style: normal;
+	font-stretch: normal
+}
+.AtlasTypewriter-Regular-Web {
+	font-family: 'Atlas Typewriter Web';
+	font-weight: 400;
+	font-style: normal;
+	font-stretch: normal
+}

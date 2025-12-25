@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>Música Chilena - Muzik Chile - La Primera Vitrina Musical #1</title>
+
+<meta name="author"content="Claudio Berrios" />
+<meta property="og:url"content="http://muzik.cl/">
+<meta property="og:title"         content="Muzik Chile... La Primera Vitrina Musical Chilena #1">
+<meta property="og:description"   content="Muzik Chile... Una nueva vitrina músical 100% Chilena, Nuestro objetivo es dar a conocer el trabajo digital de artistas de todos los géneros a lo largo de todo Chile.">
+
+
+<meta property="og:image" content="http://muzik.cl/img/muzik_facebook200.png"/>
+<meta property="og:site_name" content="http://muzik.cl/" />
+<meta NAME="AUTHOR" CONTENT="Muzik">
+<meta NAME="REPLY-TO" CONTENT="hola@muzik.cl">
+<link REV="made" href="mailto:hola@muzik.cl">
+
+<meta NAME="DESCRIPTION" CONTENT="Muzik Chile... La Primera Vitrina Musical Chilena #1 ,Muzik Chile... Una nueva vitrina músical 100% Chilena, Nuestro objetivo es dar a conocer el trabajo digital de artistas de todos los géneros a lo largo de todo Chile.">
+<meta NAME="KEYWORDS" CONTENT="Nueva musica chilena 2019, Chile, Música Chilena .... Muzik Fomentando la musica chilena, TV online, Canales de Television de Chile, Señal en vivo, Chile TV Television Online Canales, videos chilenos, grupos chilenos, Radio Online , Radios Online chilenas, musica chilena para escuchar 2019 ">
+
+
+
+<meta name="revisit" content="1 days">
+<meta http-equiv="expires" content="0">
+<meta http-equiv="Cache-Control" content="no-cache">
+<meta http-equiv="Pragma" CONTENT="no-cache">
+<meta http-equiv="Content-Language" content="es"/>
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="stylesheet" href="css/muzik.min.css" />
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="stylesheet" href="css/muzik.min.css" />
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KDSHJXZ');</script>
+<!-- End Google Tag Manager -->
+</head>
+
+<body onload="cambiar()">
+ 
+<div id="container">
+  <div id="about">
+    <h1>Muzik Chile - Música Chilena #muzikchile</h1>
+    <h2>música chilena tv online  Canales de Television de Chile</h2>
+    <h3>grupos chilenos</h3>
+    <div class="overlay-bg">
+      <div class="overlay-table">
+        <div class="overlay-table-inner">
+          <div style="text-align:left;">
+            <p>Muzik Chile es una Nueva vitrina Musical, Su objetivo es dar a conocer el trabajo digital  de artistas de todos los géneros a lo largo de todo Chile.</p>
+          </div>
+        </div>
+      </div>
+    </div >
+  </div>
+  <main id="content" role="main">
+    <div id="prog-container">
+      <div id="progress"></div>
+    </div>
+    <div id="holder"></div>
+    <p id="info-btn"><img src="img/fullscreen.png" alt="Pantalla Completa"> </p>
+    <p id="next-btn"><img src="img/play.png" id="play" style="display: none;" alt="Play"><img src="img/pause.png" id="pause" alt="Pause"> </p>
+	  <div id="info"> </div>
+	  <h1>
+		<a href="http://www.muzik.cl/muzikchile/" target="_blank" title="Música Chilena">
+			<img alt="logo muzik chile" src="img/logo_muzik.png">
+		</a>
+	</h1>
+    <p id="play-btn"> </p>
+    <div  id="box2"><a href="https://www.facebook.com/muzikchile/ " target="_blank"><img src="img/facebook.png" alt="Facebook Muzik Chile" ></a></div>
+    <div  id="box3" ><a href="https://twitter.com/Muzikchile " target="_blank"><img src="img/twiter.png" alt="Twitter Muzik Chile" ></a></div>
+    <div id="video-player">
+      <video id="vid1" class="video-js vjs-default-skin" preload="auto" width="100%" height="100%" quality="480p"> </video>
+    </div>
+  </main>
+</div>
+</body>
+
+    <script src="js/math.js"></script> 
+    <script src="js/track.js?version=523555555341" id="ia"></script> 
+    <script src="js/data.js"></script> 
+    <script src="js/muzik.min.js"></script> 
+    <script type="text/template" id="video-info-template">			
+			<p><i>
+				<% if (tracktitle !== "") { %>
+					<% if (trackLink !== "") { %>
+						<a href="<%= trackLink %>" target="_blank">
+					<% } %>
+					<%= tracktitle %>
+					<% if (trackLink !== "") { %>
+						</a>
+					<% } %>
+				<% } %>
+
+			
+				<% if (tracktitle !== "" && artist !== "") { %></i>
+				<br />
+				<strong>
+				<% } %>
+				
+				<% if (artist !== "") { %>
+					<% if (artistLink !== "") { %>
+						<a href="<%= artistLink %>" target="_blank">
+					<% } %>
+					<%= artist %>
+					<% if (artistLink !== "") { %>
+						</a>
+					<% } %>
+				<% } %>
+				
+			</strong>
+				<% if (album !== "") { %>
+					<% if (albumLink !== "") { %>
+						<a href="<%= albumLink %>" target="_blank">
+					<% } %>
+					<%= album %>
+					<% if (albumLink !== "") { %>
+						</a>
+					<% } %>
+				<% } %>
+				
+			<br /><span class="ubicacion">
+				<% if (ubicacion !== "") { %>
+					<% if (labelLink !== "") { %>
+						<a href="<%= labelLink %>" target="_blank">
+					<% } %>
+					<%= ubicacion %>
+					<% if (labelLink !== "") { %>
+						</a>
+					<% } %>
+				<% }%>
+
+				<% if (ubicacion !== "" && publisher !== "") { %>
+				 / 
+				 <% }%>
+
+				 <% if (publisher !== "") { %>
+				 	<%= publisher %>
+				 <% }%></span></p>
+		
+		</script> 
+    <script src="js/function.js"></script> 
+     <script>function cambiar(){
+     document.getElementById("ia").src = cambia_track[rand(3)];
+}
+
+function rand(n){
+// creamos un numero al azar entre 1 y 10 (o cual sea la cantidad de imágenes)
+ return(Math.floor(Math.random() * n + 1 ));
+}
+//guardas imagenes en el array
+var cambia_track = new Array();
+cambia_track[1] = "js/track.js?version=521555555331";
+cambia_track[2] = "js/track1.js?version=5215555331";
+
+</script>
+    <script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+  ga('create', 'UA-77842622-1', 'auto');
+  ga('send', 'pageview');
+</script> 
+ <script type="text/javascript">
+document.oncontextmenu = function(){return false;}
+</script> 
+
+
+<style>
+	.vjs-youtube.vjs-user-inactive .vjs-tech.onDesktop {
+    pointer-events: auto !important;
+}
+</style>
+<!-- The core Firebase JS SDK is always required and must be listed first -->
+<script src="https://www.gstatic.com/firebasejs/6.3.0/firebase-app.js"></script>
+
+<!-- TODO: Add SDKs for Firebase products that you want to use
+     https://firebase.google.com/docs/web/setup#config-web-app -->
+
+<script>
+  // Your web app's Firebase configuration
+  var firebaseConfig = {
+    apiKey: "AIzaSyB4TdRaT_XYKrbGsCdm70oxg1kC9RcNypI",
+    authDomain: "muzikchile-6bd02.firebaseapp.com",
+    databaseURL: "https://muzikchile-6bd02.firebaseio.com",
+    projectId: "muzikchile-6bd02",
+    storageBucket: "",
+    messagingSenderId: "669704057551",
+    appId: "1:669704057551:web:b1586e2b1fdd5551"
+  };
+  // Initialize Firebase
+  firebase.initializeApp(firebaseConfig);
+</script>
+</html>
